@@ -69,7 +69,7 @@ export const botConfig = {
     // Embed colors by application status.
     statusColors: {
       pending: "#FFA500",
-      approved: "#00FF00",
+      approved: "#FF4A3",
       denied: "#FF0000",
     },
 
